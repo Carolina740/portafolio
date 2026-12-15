@@ -1,36 +1,41 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Portafolio de Carolina Gutiérrez
 
-## Getting Started
+Portafolio personal de Carolina Gutiérrez, estudiante de Ingeniería de Sistemas en
+cuarto semestre. Presenta su práctica con React, Next.js e interfaces para sistemas
+de escritorio. Las vistas de la sección de desarrollo son demostraciones visuales,
+no proyectos publicados o trabajos para clientes.
 
-First, run the development server:
+## Desarrollo local
+
+Requiere Node.js 20.9 o posterior.
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Abre [http://localhost:3000](http://localhost:3000).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Para comprobar la versión de producción antes de publicarla:
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npm run lint
+npm run build
+```
 
-## Learn More
+## Publicar en Vercel
 
-To learn more about Next.js, take a look at the following resources:
+1. Sube este proyecto a un repositorio de GitHub.
+2. Inicia sesión en [vercel.com](https://vercel.com/) y selecciona **Add New → Project**.
+3. Importa el repositorio de GitHub. Vercel detectará Next.js automáticamente.
+4. Conserva los ajustes detectados y pulsa **Deploy**.
+5. Al terminar, Vercel mostrará la URL pública. Los siguientes cambios que subas a la rama principal se publicarán automáticamente.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+También puedes desplegar desde la terminal con `npx vercel` y completar el inicio de sesión cuando te lo solicite.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Personalización
 
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- Contenido, navegación y secciones: `src/app/page.tsx`.
+- Colores, tipografía y diseño responsive: `src/app/globals.css`.
+- Título y descripción para buscadores: `src/app/layout.tsx`.
+- Retrato: `public/carolina-portrait.jpg`.
